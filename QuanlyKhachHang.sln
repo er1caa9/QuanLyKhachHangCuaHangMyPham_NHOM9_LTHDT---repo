@@ -1,0 +1,49 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36518.9
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GUI_QLKH", "GUI_QLKH\GUI_QLKH.csproj", "{99564E8F-D8EF-43BC-AC7A-553246AE4B55}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BLL_QLKH", "BLL_QLKH\BLL_QLKH.csproj", "{F28BAE39-03BF-4268-8F57-F918F2CE7310}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DAL_QLKH", "DAL_QLKH\DAL_QLKH.csproj", "{2C500903-D1FC-4170-8F02-F6F4C2F7D171}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "DTO_QLKH", "DTO_QLKH\DTO_QLKH.csproj", "{64B1CA17-3418-4DBE-AFE3-E419AC8A4F0F}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Data", "Data", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+	ProjectSection(SolutionItems) = preProject
+		Data\DanhSachKhachHang.XML = Data\DanhSachKhachHang.XML
+		Data\DanhSachSanPham.XML = Data\DanhSachSanPham.XML
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{99564E8F-D8EF-43BC-AC7A-553246AE4B55}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{99564E8F-D8EF-43BC-AC7A-553246AE4B55}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{99564E8F-D8EF-43BC-AC7A-553246AE4B55}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{99564E8F-D8EF-43BC-AC7A-553246AE4B55}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F28BAE39-03BF-4268-8F57-F918F2CE7310}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F28BAE39-03BF-4268-8F57-F918F2CE7310}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F28BAE39-03BF-4268-8F57-F918F2CE7310}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F28BAE39-03BF-4268-8F57-F918F2CE7310}.Release|Any CPU.Build.0 = Release|Any CPU
+		{2C500903-D1FC-4170-8F02-F6F4C2F7D171}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{2C500903-D1FC-4170-8F02-F6F4C2F7D171}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{2C500903-D1FC-4170-8F02-F6F4C2F7D171}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{2C500903-D1FC-4170-8F02-F6F4C2F7D171}.Release|Any CPU.Build.0 = Release|Any CPU
+		{64B1CA17-3418-4DBE-AFE3-E419AC8A4F0F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{64B1CA17-3418-4DBE-AFE3-E419AC8A4F0F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{64B1CA17-3418-4DBE-AFE3-E419AC8A4F0F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{64B1CA17-3418-4DBE-AFE3-E419AC8A4F0F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {F8AADC3F-74B6-4D7F-819B-88B4EFCE4E4E}
+	EndGlobalSection
+EndGlobal
